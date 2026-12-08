@@ -1,10 +1,56 @@
 {
   "city": "Birmingham",
   "stations": [
-         
+       {
+      "name": "Ameenia Sultania",
+      "url": "http://lb.mymasjid.stream/ameeniasultaniaet"
+    },
+    
     {
       "name": "Birmingham Central Mosque",
       "url": "http://cast6.asurahosting.com/proxy/syed/stream"
-    } 
+    },
+    
+    {
+      "name": "Ghamkol Sharif",
+      "url": "http://lb.mymasjid.stream/ghamkolsharifbham"
+    },
+   
+    {
+      "name": "Jamia Masjid Hamza",
+      "url": "http://lb.mymasjid.stream/hamzabham"
+    },
+    {
+      "name": "Jamia Qadria",
+      "url": "http://lb.mymasjid.stream/jamiaqadriatrust"
+    },
+    {
+      "name": "Jami Mosque",
+      "url": "http://lb.mymasjid.stream/jmicbham"
+    },
+        {
+      "name": "Lozells Central Mosque",
+      "url": "http://lb.mymasjid.stream/lozellscentral"
+    },
+    {
+      "name": "Manarat Foundation",
+      "url": "http://lb.mymasjid.stream/manaratbham"
+    },
+    {
+      "name": "Masjid Aisha Handsworth ",
+      "url": "http://lb.mymasjid.stream/aishabham"
+    },
+             {
+      "name": "Sirajam Muneera",
+      "url": "http://lb.mymasjid.stream/sirajammuneera"
+    },
+    {
+      "name": "Sultan-Bahu Trust",
+      "url": "http://lb.mymasjid.stream/bahubham"
+    },
+        {
+      "name": "UKIM Sparkbrook",
+      "url": "http://lb.mymasjid.stream/sparkbrookic"
+    }
   ]
 }
